@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SailPalma AI reel</title>
+<meta name="description" content="A photoreal 31-second catamaran charter reel for SailPalma, built in one night from a 3D previs and MAGI-2, for about $8 of AI generation.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SailPalma AI reel">
+<meta property="og:description" content="A photoreal charter reel, built in one night for about $8 of AI generation.">
+<meta property="og:url" content="https://agentdynarq.github.io/sailpalma-reel/">
+<meta property="og:image" content="https://agentdynarq.github.io/sailpalma-reel/media/v5.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a3442'/%3E%3Cpath d='M16 5v19H7z' fill='%2317b3aa'/%3E%3Cpath d='M17 9v15h7z' fill='%23eef5f3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ea,#0b1f27);--ink:light-dark(#10232b,#e8eee9);--mute:light-dark(#4b5d63,#a7b8bb);--card:light-dark(#ffffff,#10303b);--line:light-dark(#dcd6c8,#1f4552);--sea:#0a3442;--sea2:#0e4a5c;--tq:#17b3aa;--tqd:light-dark(#0b8b84,#3fd3c9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,64px);font-style:italic;font-weight:500}
+h2{font-size:clamp(32px,4.2vw,48px)}
+h3{font-size:26px}
+p{margin:0 0 12px}
+a{color:var(--tqd)}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+video{display:block;width:100%;height:auto;background:#06161c;border-radius:14px}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sea),var(--sea2));color:#eef5f3}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center}
+.hero p.lead{font-size:clamp(18px,2vw,21px);max-width:34em;color:#d6e6e4;margin-top:18px}
+video:fullscreen{border-radius:0;background:#000}
+video:-webkit-full-screen{border-radius:0;background:#000}
+.vbox{position:relative}
+.fs{position:absolute;top:10px;right:10px;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:0;border-radius:999px;background:#06161cb8;color:#fff;font:500 13px/1 Jost,system-ui,sans-serif;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .15s}
+.fs:hover{background:#0b8b84e6}
+.fs:focus-visible{outline:2px solid var(--tq);outline-offset:2px}
+.fs svg{flex:none}
+@media(hover:none){.fs{min-height:40px}}
+.reel{justify-self:center;width:min(100%,390px)}
+.reel .cap{text-align:center;font-size:14px;color:#9fbcb8;margin:12px 0 0}
+.phone{width:100%;padding:10px;border-radius:30px;background:#06161c;box-shadow:0 30px 60px -20px #000a}
+.phone video{border-radius:22px;aspect-ratio:9/16}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px}
+.fig{padding-top:6px}
+.fig b{display:block;font:600 clamp(28px,3.4vw,40px)/1 "Cormorant Garamond",serif;color:#fff}
+.fig span{font-size:14px;color:#bcd3d0}
+.fig.hi b{color:var(--tq)}
+.note{font-size:13px;color:var(--mute)}
+.hero .note{color:#9fbcb8;margin-top:14px}
+/* versions */
+.vers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.ver{background:var(--card);border-radius:16px;padding:12px 12px 16px;border:1px solid var(--line)}
+.ver video{aspect-ratio:9/16}
+.ver h3{margin:14px 4px 2px}
+.ver .tag{margin:0 4px 8px;font-size:14px;color:var(--mute)}
+.ver ul{margin:0;padding:0 4px 0 22px;font-size:15px}
+.ver li{margin-bottom:4px}
+.ver .cost{margin:12px 4px 0;font-weight:600}
+.ver.final{border:2px solid var(--tq)}
+.ver.final .cost{color:var(--tqd)}
+/* method */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px;counter-reset:s}
+.step{padding-top:4px}
+.step h3{font-size:24px;margin-bottom:6px}
+.cmps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.cmp video{aspect-ratio:9/8}
+.cmp p{margin:8px 2px 0;font-size:15px}
+.cmp .lr{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:6px}
+/* costs */
+.costs{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,5vw,64px);align-items:start;margin-top:24px}
+.bar{margin-bottom:16px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:5px}
+.bar .lab b{white-space:nowrap}
+.track{height:22px;background:light-dark(#e7e1d3,#143a46);border-radius:6px;overflow:hidden}
+.fill{height:100%;background:light-dark(#8aa3a8,#4d7480);border-radius:6px}
+.bar.win .fill{background:var(--tq)}
+.bar.est .fill{background:repeating-linear-gradient(135deg,var(--tq) 0 8px,transparent 8px 14px);border:1px solid var(--tq)}
+.rates{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.rates div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.rates div:last-child{border:0}
+.next{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.next div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.next h3{font-size:24px;margin-bottom:6px}
+.fine{border-top:1px solid var(--line)}
+.fine ul{padding-left:20px;margin:10px 0 0}
+@media(max-width:980px){.vers{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .wrap,.costs{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.cmps,.next{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.vers,.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>A photoreal charter reel, built in one night for about $8 of AI generation</h1>
+      <p class="lead">A 31-second Instagram and TikTok reel for SailPalma's Fountaine Pajot catamaran charters from Palma de Mallorca. Every shot was first built in 3D, so the boat, the skipper's helm and every guest are where they really are. The AI only adds the realism.</p>
+      <div class="figs">
+        <div class="fig"><b>27</b><span>beat-locked cuts in 31 s</span></div>
+        <div class="fig"><b>16</b><span>AI clips, 0 retries</span></div>
+        <div class="fig hi"><b>≈ $8</b><span>generation cost (161 credits)</span></div>
+        <div class="fig"><b>1 night</b><span>from 3D model to final cut</span></div>
+      </div>
+      <p class="note">Dollar figures assume about $0.049 per Higgsfield credit (Plus plan rate, approximate).</p>
+    </div>
+    <div class="reel">
+      <div class="phone"><video src="media/v5.mp4" poster="media/v5.jpg" autoplay muted loop playsinline controls preload="metadata" data-sound data-restart></video></div>
+      <p class="cap">Tap Full screen to watch with sound.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="versions">
+  <div class="wrap">
+    <h2>Four versions: what the client rejected, and what fixed it</h2>
+    <div class="vers" id="vers"></div>
+  </div>
+</section>
+
+<section class="band" id="method" style="padding-top:0">
+  <div class="wrap">
+    <h2>How v5 is made: 3D first, then AI</h2>
+    <div class="steps" id="steps"></div>
+    <div class="cmps" id="cmps"></div>
+  </div>
+</section>
+
+<section class="band" id="costs" style="padding-top:0">
+  <div class="wrap">
+    <h2>Cost per reel is falling fast</h2>
+    <div class="costs">
+      <div id="bars"></div>
+      <div class="rates" id="rates"></div>
+    </div>
+    <p class="note" style="margin-top:14px">Credits are Higgsfield workspace credits as billed. v5 tonight also used 38 credits of one-off method tests, which are not part of the per-reel cost. The library figure is an estimate.</p>
+  </div>
+</section>
+
+<section class="band" id="next" style="padding-top:0">
+  <div class="wrap">
+    <h2>What scales next</h2>
+    <div class="next" id="nextc"></div>
+  </div>
+</section>
+
+<section class="band fine">
+  <div class="wrap">
+    <h3>Notes before publishing the reel</h3>
+    <ul>
+      <li>Music: "More Than You Know (Mont Rouge Remix)" by Axwell /\ Ingrosso is a draft bed. It is not licensed for commercial use yet. Use the platform's in-app music or a licensed copy.</li>
+      <li>The footage is AI-generated. Switch on Instagram's and TikTok's AI-generated label when posting.</li>
+      <li>SailPalma operates six Fountaine Pajot catamarans, from the Isla 40 to the Elba 45. This reel shows the Isla 40. The Elba 45 is also modelled.</li>
+    </ul>
+    <p class="note" style="margin-top:14px">Prepared 19 December 2026.</p>
+  </div>
+</section>
+
+<script>
+{
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const vers = [
+  {v:'v1', t:'First attempt', tag:'Early pipeline, AI-generated music', bad:['Boring opening, "tinkle-bell" AI music','People looked AI; guest count changed between shots','Misspelled hull lettering; an Ibiza-looking rock','Rendered small and upscaled'], cost:'Cost not recorded'},
+  {v:'v2', t:'Quality approved', tag:'Seedance 2.5, 720p, AI music', bad:['Slow pontoon opening; AI music banned by client','Skipper steering from the back of the boat (impossible)','End card text off-centre'], cost:'221.88 credits (≈ $11)'},
+  {v:'v3', t:'Salvage cut', tag:'Seedance 2.5, several paid attempts, real music', bad:['Clips held 4 to 9 s read as AI','"Video-game" look; skipper facing the wrong way','Across attempts: wrong headcounts, a second boat'], cost:'672 credits across attempts (≈ $33)'},
+  {v:'v5', t:'Final', tag:'Blender 3D previs + MAGI-2, real music', bad:['Real Fountaine Pajot Isla 40 shape and helm','27 cuts on the beat, none longer than 2.4 s','Editorial titles; every clip checked, 0 retries'], cost:'161.25 credits (≈ $8)', final:true}
+];
+document.getElementById('vers').innerHTML = vers.map(x => `
+  <article class="ver${x.final ? ' final' : ''}">
+    <video src="media/${x.v}.mp4" poster="media/${x.v}.jpg" controls playsinline preload="metadata" data-sound></video>
+    <h3>${esc(x.v)}: ${esc(x.t)}</h3>
+    <p class="tag">${esc(x.tag)}</p>
+    <ul>${x.bad.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
+    <p class="cost">${esc(x.cost)}</p>
+  </article>`).join('');
+
+const steps = [
+  ['Build the real boat in 3D','The catamaran is modelled in Blender to its real size and layout, from Fountaine Pajot drawings and SailPalma photos. The Mallorca coast, a turquoise cove and Palma old port with the cathedral are built too.'],
+  ['Block every shot','Cameras, movement and each person are placed shot by shot: who sits where, which way the skipper faces. Each shot renders as a 4-second reference video.'],
+  ['Make one photoreal frame','An image model turns the first frame into a photograph, using real boat photos as references. Mistakes are caught here, at 0.75 credits instead of 10.'],
+  ['AI follows the 3D video','MAGI-2 receives the 3D clip plus the photoreal frame and recreates the exact camera move and positions as realistic footage. Then it is cut to the beat with titles.']
+];
+document.getElementById('steps').innerHTML = steps.map(s => `<div class="step"><h3>${esc(s[0])}</h3><p>${esc(s[1])}</p></div>`).join('');
+
+const cmps = [
+  ['s13','Drone orbit: the AI keeps the exact camera path and timing.'],
+  ['s17','Lunch at anchor: five people, the right seats, the hostess serving.'],
+  ['s04','The skipper at the starboard helm, facing forward, as on the real boat.']
+];
+document.getElementById('cmps').innerHTML = cmps.map(c => `
+  <figure class="cmp" style="margin:0">
+    <video src="media/cmp_${c[0]}.mp4" poster="media/cmp_${c[0]}.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <div class="lr"><span>Blender previs</span><span>Final AI shot</span></div>
+    <p>${esc(c[1])}</p>
+  </figure>`).join('');
+
+const bars = [
+  {l:'v2, Seedance 2.5', c:221.88, d:'≈ $11'},
+  {l:'v3, Seedance 2.5 attempts', c:672, d:'≈ $33'},
+  {l:'v5, 3D previs + MAGI-2', c:161.25, d:'≈ $8', win:true},
+  {l:'Next reels, reusing the clip library', c:60, d:'≈ $2.50 to $3.50', est:true, r:'50 to 70'}
+];
+const max = 672;
+document.getElementById('bars').innerHTML = bars.map(b => `
+  <div class="bar${b.win ? ' win' : ''}${b.est ? ' est' : ''}">
+    <div class="lab"><span>${esc(b.l)}</span><b>${esc(b.r || b.c)} credits · ${esc(b.d)}</b></div>
+    <div class="track"><div class="fill" style="width:${(b.c / max * 100).toFixed(1)}%"></div></div>
+  </div>`).join('');
+
+const rates = [['Seedance 2.5 video','7 credits / s'],['MAGI-2 video, 1080p','2.5 credits / s'],['Photoreal frame (Nano Banana 3)','0.75 credits'],['One finished 4 s clip','≈ 10.75 credits'],['Blender, editing, titles','Local, no credits']];
+document.getElementById('rates').innerHTML = '<h3 style="margin-bottom:8px">Unit prices</h3>' + rates.map(r => `<div><span>${esc(r[0])}</span><b>${esc(r[1])}</b></div>`).join('');
+
+const nxt = [
+  ['A clip library','All 16 approved clips are kept. Daily reels remix them with new hooks, titles and music, plus a few new shots, so most of each reel is already paid for.'],
+  ['More boats and places','The Elba 45 and Palma old port are already modelled. New locations, such as Tenerife for the sister brand, and new guest groups are added as data, not new code.'],
+  ['One prompt to a reel','The goal is a product where a concept prompt produces the shot plan, 3D previs, AI clips and the cut, with a person approving the frames and the final cut.']
+];
+document.getElementById('nextc').innerHTML = nxt.map(n => `<div><h3>${esc(n[0])}</h3><p>${esc(n[1])}</p></div>`).join('');
+
+// Full screen for every video. Reels play with sound; side-by-sides stay silent.
+const icon = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const isFs = () => document.fullscreenElement || document.webkitFullscreenElement;
+const restore = v => { if (v.dataset.ctl === '0') v.controls = false; delete v.dataset.ctl; };
+const openFs = v => {
+  if (v.dataset.ctl === undefined) v.dataset.ctl = v.controls ? '1' : '0';
+  v.controls = true;
+  if ('sound' in v.dataset) { v.muted = false; if ('restart' in v.dataset) v.currentTime = 0; }
+  const p = v.play(); if (p && p.catch) p.catch(() => {});
+  try {
+    if (v.requestFullscreen) { const r = v.requestFullscreen(); if (r && r.catch) r.catch(() => {}); }
+    else if (v.webkitRequestFullscreen) v.webkitRequestFullscreen();
+    else if (v.webkitEnterFullscreen) {
+      if (v.readyState >= 1) v.webkitEnterFullscreen();
+      else v.addEventListener('loadedmetadata', () => { try { v.webkitEnterFullscreen(); } catch (e) {} }, {once: true});
+    }
+  } catch (e) {}
+};
+document.querySelectorAll('video').forEach(v => {
+  const box = document.createElement('div');
+  box.className = 'vbox';
+  v.parentNode.insertBefore(box, v);
+  box.appendChild(v);
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.className = 'fs';
+  b.setAttribute('aria-label', 'Play this video full screen');
+  b.innerHTML = icon + '<span>Full screen</span>';
+  b.addEventListener('click', () => openFs(v));
+  box.appendChild(b);
+  v.addEventListener('webkitendfullscreen', () => restore(v));
+});
+const onFsChange = () => { if (!isFs()) document.querySelectorAll('video[data-ctl]').forEach(restore); };
+document.addEventListener('fullscreenchange', onFsChange);
+document.addEventListener('webkitfullscreenchange', onFsChange);
+}
+</script>
+</body>
+</html>
